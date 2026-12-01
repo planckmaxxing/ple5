@@ -1,0 +1,1338 @@
+{
+  "split": "test_56_hidden",
+  "snapshot_date": "2026-12-01",
+  "entries": [
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "agy",
+      "family": "gemini",
+      "score": "0.507",
+      "cost": "$10.13",
+      "pareto_front": true,
+      "native_harness": true
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "claude-code",
+      "family": "claude",
+      "score": "0.483",
+      "cost": "$17.12",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "agy",
+      "family": "gemini",
+      "score": "0.468",
+      "cost": "$7.16",
+      "pareto_front": true,
+      "native_harness": true
+    },
+    {
+      "model": "GPT 6 Astra",
+      "harness": "codex",
+      "family": "gpt",
+      "score": "0.458",
+      "cost": "$9.53",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "claude-code",
+      "family": "claude",
+      "score": "0.435",
+      "cost": "$18.68",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "claude-code",
+      "family": "claude",
+      "score": "0.416",
+      "cost": "$19.40",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "agy",
+      "family": "gemini",
+      "score": "0.406",
+      "cost": "$7.70",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "agy",
+      "family": "gemini",
+      "score": "0.401",
+      "cost": "$5.40",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "claude-code",
+      "family": "claude",
+      "score": "0.400",
+      "cost": "$16.52",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "claude-code",
+      "family": "claude",
+      "score": "0.345",
+      "cost": "$26.46",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "grok-build",
+      "family": "grok",
+      "score": "0.301",
+      "cost": "$10.18",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "agy",
+      "family": "gemini",
+      "score": "0.275",
+      "cost": "$2.60",
+      "pareto_front": true,
+      "native_harness": true
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "dsh",
+      "family": "deepseek",
+      "score": "0.144",
+      "cost": "$6.30",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "agy",
+      "family": "gemini",
+      "score": "0.138",
+      "cost": "$2.47",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "agy",
+      "family": "gemma",
+      "score": "0.042",
+      "cost": "$0.21",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "gpt-oss 120B",
+      "harness": "codex",
+      "family": "gpt",
+      "score": "0.038",
+      "cost": "$0.18",
+      "pareto_front": false,
+      "native_harness": true
+    },
+    {
+      "model": "GLM 5.2",
+      "harness": "codex",
+      "family": "glm",
+      "score": "0.250",
+      "cost": "$12.57",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "claude-code",
+      "family": "qwen",
+      "score": "0.062",
+      "cost": "$0.13",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "opencode",
+      "family": "kimi",
+      "score": "0.062",
+      "cost": "$0.28",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "claude-code",
+      "family": "minimax",
+      "score": "0.057",
+      "cost": "$0.10",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "openhands",
+      "family": "qwen",
+      "score": "0.043",
+      "cost": "$0.77",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "openhands",
+      "family": "llama",
+      "score": "0.007",
+      "cost": "$0.18",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "hermes",
+      "family": "gemini",
+      "score": "0.525",
+      "cost": "$18.13",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "claude-code",
+      "family": "gemini",
+      "score": "0.519",
+      "cost": "$10.71",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "codex",
+      "family": "gemini",
+      "score": "0.493",
+      "cost": "$19.89",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "openhands",
+      "family": "claude",
+      "score": "0.486",
+      "cost": "$14.87",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "pi",
+      "family": "gemini",
+      "score": "0.484",
+      "cost": "$8.78",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "agy",
+      "family": "claude",
+      "score": "0.477",
+      "cost": "$42.32",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "opencode",
+      "family": "gemini",
+      "score": "0.476",
+      "cost": "$9.22",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "pi",
+      "family": "claude",
+      "score": "0.472",
+      "cost": "$13.35",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "hermes",
+      "family": "claude",
+      "score": "0.466",
+      "cost": "$16.03",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "opencode",
+      "family": "claude",
+      "score": "0.465",
+      "cost": "$12.87",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "harness": "codex",
+      "family": "claude",
+      "score": "0.464",
+      "cost": "$37.62",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "hermes",
+      "family": "claude",
+      "score": "0.451",
+      "cost": "$14.71",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "hermes",
+      "family": "gemini",
+      "score": "0.451",
+      "cost": "$17.85",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "harness": "openhands",
+      "family": "gemini",
+      "score": "0.450",
+      "cost": "$18.48",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "agy",
+      "family": "claude",
+      "score": "0.449",
+      "cost": "$33.89",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "claude-code",
+      "family": "gemini",
+      "score": "0.443",
+      "cost": "$16.67",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "pi",
+      "family": "claude",
+      "score": "0.442",
+      "cost": "$11.77",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "hermes",
+      "family": "gemini",
+      "score": "0.437",
+      "cost": "$7.74",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "codex",
+      "family": "claude",
+      "score": "0.431",
+      "cost": "$42.56",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "claude-code",
+      "family": "gemini",
+      "score": "0.430",
+      "cost": "$4.79",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "openhands",
+      "family": "claude",
+      "score": "0.426",
+      "cost": "$17.13",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "opencode",
+      "family": "claude",
+      "score": "0.425",
+      "cost": "$10.53",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "pi",
+      "family": "claude",
+      "score": "0.418",
+      "cost": "$15.26",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "codex",
+      "family": "claude",
+      "score": "0.417",
+      "cost": "$35.77",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "hermes",
+      "family": "claude",
+      "score": "0.417",
+      "cost": "$22.19",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "agy",
+      "family": "claude",
+      "score": "0.415",
+      "cost": "$29.59",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "pi",
+      "family": "claude",
+      "score": "0.413",
+      "cost": "$17.34",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "opencode",
+      "family": "gemini",
+      "score": "0.412",
+      "cost": "$12.41",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "claude-code",
+      "family": "gemini",
+      "score": "0.411",
+      "cost": "$8.51",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "codex",
+      "family": "gemini",
+      "score": "0.408",
+      "cost": "$14.03",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "harness": "openhands",
+      "family": "claude",
+      "score": "0.407",
+      "cost": "$15.72",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "agy",
+      "family": "claude",
+      "score": "0.407",
+      "cost": "$25.08",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "opencode",
+      "family": "gemini",
+      "score": "0.406",
+      "cost": "$4.43",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "hermes",
+      "family": "claude",
+      "score": "0.404",
+      "cost": "$13.89",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "opencode",
+      "family": "claude",
+      "score": "0.404",
+      "cost": "$12.51",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "opencode",
+      "family": "claude",
+      "score": "0.399",
+      "cost": "$18.27",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "harness": "openhands",
+      "family": "claude",
+      "score": "0.399",
+      "cost": "$29.17",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "harness": "codex",
+      "family": "claude",
+      "score": "0.389",
+      "cost": "$20.77",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "codex",
+      "family": "gemini",
+      "score": "0.389",
+      "cost": "$7.13",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "hermes",
+      "family": "gemini",
+      "score": "0.389",
+      "cost": "$7.92",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "pi",
+      "family": "gemini",
+      "score": "0.388",
+      "cost": "$4.01",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "opencode",
+      "family": "gemini",
+      "score": "0.373",
+      "cost": "$7.04",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "pi",
+      "family": "gemini",
+      "score": "0.370",
+      "cost": "$14.41",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "pi",
+      "family": "gemini",
+      "score": "0.366",
+      "cost": "$7.00",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "codex",
+      "family": "claude",
+      "score": "0.345",
+      "cost": "$28.77",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "pi",
+      "family": "claude",
+      "score": "0.342",
+      "cost": "$21.17",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "opencode",
+      "family": "claude",
+      "score": "0.341",
+      "cost": "$22.95",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "hermes",
+      "family": "claude",
+      "score": "0.333",
+      "cost": "$24.30",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "openhands",
+      "family": "claude",
+      "score": "0.332",
+      "cost": "$25.83",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Claude Fable 5",
+      "harness": "agy",
+      "family": "claude",
+      "score": "0.325",
+      "cost": "$54.19",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "pi",
+      "family": "grok",
+      "score": "0.302",
+      "cost": "$8.01",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "codex",
+      "family": "gemini",
+      "score": "0.294",
+      "cost": "$21.31",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "harness": "openhands",
+      "family": "gemini",
+      "score": "0.291",
+      "cost": "$18.30",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "harness": "openhands",
+      "family": "gemini",
+      "score": "0.290",
+      "cost": "$7.54",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "opencode",
+      "family": "grok",
+      "score": "0.284",
+      "cost": "$10.25",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "openhands",
+      "family": "gemini",
+      "score": "0.282",
+      "cost": "$3.21",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "agy",
+      "family": "grok",
+      "score": "0.278",
+      "cost": "$16.81",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "codex",
+      "family": "gemini",
+      "score": "0.278",
+      "cost": "$3.61",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "openhands",
+      "family": "grok",
+      "score": "0.275",
+      "cost": "$8.89",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "claude-code",
+      "family": "gemini",
+      "score": "0.272",
+      "cost": "$2.61",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "pi",
+      "family": "gemini",
+      "score": "0.268",
+      "cost": "$2.68",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "claude-code",
+      "family": "grok",
+      "score": "0.266",
+      "cost": "$12.75",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "codex",
+      "family": "grok",
+      "score": "0.259",
+      "cost": "$7.02",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "opencode",
+      "family": "gemini",
+      "score": "0.259",
+      "cost": "$2.45",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Grok 4.7",
+      "harness": "hermes",
+      "family": "grok",
+      "score": "0.256",
+      "cost": "$10.09",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "GLM 5.2",
+      "harness": "pi",
+      "family": "glm",
+      "score": "0.250",
+      "cost": "$13.66",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "GLM 5.2",
+      "harness": "hermes",
+      "family": "glm",
+      "score": "0.240",
+      "cost": "$10.83",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "harness": "openhands",
+      "family": "gemini",
+      "score": "0.238",
+      "cost": "$20.77",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "GLM 5.2",
+      "harness": "agy",
+      "family": "glm",
+      "score": "0.238",
+      "cost": "$12.71",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "GLM 5.2",
+      "harness": "openhands",
+      "family": "glm",
+      "score": "0.234",
+      "cost": "$15.50",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "opencode",
+      "family": "deepseek",
+      "score": "0.225",
+      "cost": "$3.46",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "pi",
+      "family": "deepseek",
+      "score": "0.225",
+      "cost": "$4.54",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "GLM 5.2",
+      "harness": "claude-code",
+      "family": "glm",
+      "score": "0.218",
+      "cost": "$14.78",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "harness": "hermes",
+      "family": "gemini",
+      "score": "0.174",
+      "cost": "$2.39",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "hermes",
+      "family": "gemini",
+      "score": "0.148",
+      "cost": "$2.09",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "openhands",
+      "family": "gemini",
+      "score": "0.147",
+      "cost": "$4.67",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "codex",
+      "family": "gemini",
+      "score": "0.145",
+      "cost": "$2.80",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "claude-code",
+      "family": "gemini",
+      "score": "0.144",
+      "cost": "$3.65",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "opencode",
+      "family": "gemini",
+      "score": "0.141",
+      "cost": "$2.67",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "harness": "pi",
+      "family": "gemini",
+      "score": "0.141",
+      "cost": "$2.76",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "claude-code",
+      "family": "deepseek",
+      "score": "0.117",
+      "cost": "$3.74",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "agy",
+      "family": "deepseek",
+      "score": "0.092",
+      "cost": "$3.50",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "openhands",
+      "family": "deepseek",
+      "score": "0.063",
+      "cost": "$1.65",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "hermes",
+      "family": "qwen",
+      "score": "0.062",
+      "cost": "$0.12",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "openhands",
+      "family": "qwen",
+      "score": "0.060",
+      "cost": "$0.21",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "hermes",
+      "family": "minimax",
+      "score": "0.057",
+      "cost": "$0.097",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "hermes",
+      "family": "deepseek",
+      "score": "0.053",
+      "cost": "$2.98",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "openhands",
+      "family": "minimax",
+      "score": "0.053",
+      "cost": "$0.13",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "hermes",
+      "family": "kimi",
+      "score": "0.050",
+      "cost": "$0.28",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "codex",
+      "family": "qwen",
+      "score": "0.047",
+      "cost": "$0.11",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "codex",
+      "family": "minimax",
+      "score": "0.046",
+      "cost": "$0.093",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "pi",
+      "family": "minimax",
+      "score": "0.046",
+      "cost": "$0.094",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "claude-code",
+      "family": "kimi",
+      "score": "0.046",
+      "cost": "$0.25",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "gpt-oss 120B",
+      "harness": "openhands",
+      "family": "gpt",
+      "score": "0.046",
+      "cost": "$0.14",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "opencode",
+      "family": "qwen",
+      "score": "0.045",
+      "cost": "$0.25",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "openhands",
+      "family": "gemma",
+      "score": "0.045",
+      "cost": "$0.61",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "agy",
+      "family": "qwen",
+      "score": "0.044",
+      "cost": "$0.49",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "openhands",
+      "family": "kimi",
+      "score": "0.044",
+      "cost": "$0.25",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3 Coder 480B",
+      "harness": "pi",
+      "family": "qwen",
+      "score": "0.042",
+      "cost": "$0.15",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "opencode",
+      "family": "minimax",
+      "score": "0.042",
+      "cost": "$0.079",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "gpt-oss 120B",
+      "harness": "claude-code",
+      "family": "gpt",
+      "score": "0.042",
+      "cost": "$0.11",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "harness": "codex",
+      "family": "deepseek",
+      "score": "0.041",
+      "cost": "$2.08",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "pi",
+      "family": "kimi",
+      "score": "0.040",
+      "cost": "$0.20",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "gpt-oss 120B",
+      "harness": "pi",
+      "family": "gpt",
+      "score": "0.040",
+      "cost": "$0.12",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "claude-code",
+      "family": "gemma",
+      "score": "0.038",
+      "cost": "$0.53",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "pi",
+      "family": "gemma",
+      "score": "0.038",
+      "cost": "$0.29",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "gpt-oss 120B",
+      "harness": "hermes",
+      "family": "gpt",
+      "score": "0.037",
+      "cost": "$0.16",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "gpt-oss 120B",
+      "harness": "opencode",
+      "family": "gpt",
+      "score": "0.037",
+      "cost": "$0.16",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "MiniMax M2",
+      "harness": "agy",
+      "family": "minimax",
+      "score": "0.035",
+      "cost": "$0.33",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "agy",
+      "family": "kimi",
+      "score": "0.032",
+      "cost": "$0.29",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "harness": "codex",
+      "family": "kimi",
+      "score": "0.032",
+      "cost": "$0.26",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "opencode",
+      "family": "gemma",
+      "score": "0.027",
+      "cost": "$0.45",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "pi",
+      "family": "qwen",
+      "score": "0.027",
+      "cost": "$1.05",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "claude-code",
+      "family": "qwen",
+      "score": "0.026",
+      "cost": "$0.54",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "opencode",
+      "family": "qwen",
+      "score": "0.026",
+      "cost": "$0.54",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "hermes",
+      "family": "qwen",
+      "score": "0.019",
+      "cost": "$0.41",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "hermes",
+      "family": "gemma",
+      "score": "0.018",
+      "cost": "$0.29",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "agy",
+      "family": "qwen",
+      "score": "0.014",
+      "cost": "$0.40",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Qwen3-Next 80B",
+      "harness": "codex",
+      "family": "qwen",
+      "score": "0.010",
+      "cost": "$0.56",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Gemma 4 26B",
+      "harness": "codex",
+      "family": "gemma",
+      "score": "0.007",
+      "cost": "$0.20",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "pi",
+      "family": "llama",
+      "score": "0.007",
+      "cost": "$0.34",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "claude-code",
+      "family": "llama",
+      "score": "0.004",
+      "cost": "$0.063",
+      "pareto_front": true,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "agy",
+      "family": "llama",
+      "score": "0.001",
+      "cost": "$0.060",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "codex",
+      "family": "llama",
+      "score": "0.000",
+      "cost": "$0.097",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "hermes",
+      "family": "llama",
+      "score": "0.000",
+      "cost": "$0.046",
+      "pareto_front": false,
+      "native_harness": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "harness": "opencode",
+      "family": "llama",
+      "score": "0.000",
+      "cost": "$0.004",
+      "pareto_front": true,
+      "native_harness": false
+    }
+  ]
+}
